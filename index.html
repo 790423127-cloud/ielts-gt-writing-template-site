@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>雅思 GT 写作 5.0 · 固定模板学习站</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">GT</div>
+        <div>
+          <h1>固定模板学习站</h1>
+          <p>48 题 · 5 套模板</p>
+        </div>
+      </div>
+      <nav class="nav-list">
+        <button class="nav active" data-view="home">总览</button>
+        <button class="nav" data-view="templates">5 套模板</button>
+        <button class="nav" data-view="library">48 题题库</button>
+        <button class="nav" data-view="progress">学习进度</button>
+      </nav>
+      <div class="side-card">
+        <strong>字数目标</strong>
+        <p>Task 1：160–180 词 · Task 2：255–275 词</p>
+        <p>左边背<strong>固定模板 + 扩写字块</strong>，右边看自然范文。T1 两套 · T2 三套。</p>
+      </div>
+    </aside>
+
+    <main>
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">剑桥 15–20 · 48 篇范文对齐固定模板</p>
+          <h1 id="pageTitle">固定模板学习站</h1>
+        </div>
+        <div class="header-stats">
+          <div><span id="doneCount">0</span><small>已完成</small></div>
+        </div>
+      </header>
+
+      <section id="homeView" class="view active"></section>
+      <section id="templatesView" class="view"></section>
+      <section id="libraryView" class="view"></section>
+      <section id="progressView" class="view"></section>
+    </main>
+  </div>
+
+  <dialog id="coachDialog">
+    <div class="dialog-head">
+      <div>
+        <p class="eyebrow" id="coachMeta">Cambridge · Task · 模板</p>
+        <h2 id="coachTitle">题目</h2>
+      </div>
+      <button id="closeDialog" class="close-btn" aria-label="关闭">×</button>
+    </div>
+    <div id="coachContent"></div>
+  </dialog>
+
+  <div id="toast" class="toast" hidden></div>
+
+  <button id="resetBtn" class="reset-fab" title="重置进度">↺</button>
+
+  <script src="model_answers.js?v=simple-v4"></script>
+  <script src="templates_data.js?v=simple-v4"></script>
+  <script src="subtype-ui.js?v=simple-v4"></script>
+  <script src="app.js?v=simple-v5"></script>
+</body>
+</html>

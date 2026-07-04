@@ -1,0 +1,17 @@
+# Local build, audit, and generation helpers
+*.cjs
+*.mjs
+*.cmd
+audit_*.json
+simple_band5_audit.json
+_audit_snapshot_questions.json
+_template_pdf.html
+_wc.mjs
+
+# Source notes kept locally
+48篇完整答案_简单5分终版.md
+固定模板_简单5分终版.md
+简单5分全库审计报告.md
+
+# Manual screenshots not required by the site
+manual_final_*.png
